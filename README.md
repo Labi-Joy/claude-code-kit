@@ -14,23 +14,10 @@ cd claude-code-kit
 
 The installer only touches `~/.claude/skills/`, `~/.claude/agents/`, `~/.claude/commands/`, and `~/.claude/hooks/`. Your `settings.json` is not modified.
 
-## What's in here
-
-### Skills
+## Skills
 
 - **repo-recon**: orient yourself in an unfamiliar repo. Produces a briefing covering how to build/test/run, entry points, layout, conventions, and recent activity.
-
-### Agents
-
-_(none yet)_
-
-### Slash commands
-
-_(none yet)_
-
-### Hooks
-
-_(none yet)_
+- **commit-mimic**: draft a commit message that matches the project's existing style. Samples recent git history, detects conventions (prefix style, casing, tense, body format, footers), and writes a message that fits both the staged changes and the project's tone.
 
 ## Uninstall
 
