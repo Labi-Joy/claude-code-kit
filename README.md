@@ -18,6 +18,7 @@ The installer only touches `~/.claude/skills/`, `~/.claude/agents/`, `~/.claude/
 
 - **repo-recon**: orient yourself in an unfamiliar repo. Produces a briefing covering how to build/test/run, entry points, layout, conventions, and recent activity.
 - **commit-mimic**: draft a commit message that matches the project's existing style. Samples recent git history, detects conventions (prefix style, casing, tense, body format, footers), and writes a message that fits both the staged changes and the project's tone.
+- **pr-scope**: figure out what a good pull request looks like in a repo before opening one. Reads CONTRIBUTING docs, PR templates, and recent merged PRs to produce a pre-flight checklist covering title format, body structure, sizing, required extras, CI expectations, and exemplar PRs to mimic.
 
 ## Uninstall
 
